@@ -116,6 +116,16 @@ Here I share projects, studies and practical applications in Artificial Intellig
 
 ---
 
+<h2 align="center">📊 Estatísticas do GitHub | GitHub Stats</h2>
+
+<p align="center">
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=Erg1979&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erg1979&layout=compact&theme=tokyonight"/>
+</p>
+
+
 <p align="center">
   <strong>Aprender • Desenvolver • Inovar</strong>
 </p>
