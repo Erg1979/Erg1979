@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Evandro Roberto Garcia - IA, Educação e Robótica">
+</p>
 <h1 align="center">Olá! Eu sou Evandro Roberto Garcia 👋</h1>
 
 <h3 align="center">
