@@ -45,12 +45,22 @@ Acredito que a tecnologia e a educação podem transformar vidas e construir um 
 - Tecnologia Educacional
 - Robótica e Automação
 
-### 🛠️ Tecnologias em aprendizagem
 
-- Python
-- Git e GitHub
-- Jupyter Notebook
-- Machine Learning
+<h2 align="center">🛠️ Tecnologias em Aprendizagem | Technologies I'm Learning</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-7B61FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-00A98F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Robotics-0088CC?style=for-the-badge"/>
+</p>
+
 
 ### 📚 Meus projetos
 
